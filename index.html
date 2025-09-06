@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="con">
+        <nav class="k">
+            <div class="t">Smart Personal Profile form</div>
+            <div class="j"  style="color:azure;display:  flex; justify-content: center;">
+                <div>Date & time:</div>
+                <div id="q"></div>
+            </div>
+        </nav>
+        <div class="box">
+            <div class="box1">
+                <div class="g">Enter Your Details</div>
+                <div class="op">
+                    <div>Full Name*</div>
+                    <input type="text" placeholder=" Enter Your Name" id="pname"
+                        style="width:97%; height:30px; border-radius:5px;border: 1px solid green;" required>
+                </div>
+                <div class="op">
+                    <div>Email*</div>
+                    <input type="email" placeholder=" Enter Your Email*" id="pemail"
+                        style="width:97%; height:30px; border-radius:5px;border: 1px solid green;" required>
+                </div>
+                <div class="op">
+                    <div>Phone number</div>
+                    <input type="number" placeholder=" Enter Your Phone Number" id="pphone"
+                        style="width:97%; height:30px; border-radius:5px;border: 1px solid green;" required>
+                </div>
+                <div class="op">
+                    <div>Short Bio</div>
+                    <textarea name="sh" id="pbio" style=" height:100px;width:97%; margin-bottom: 15px;"></textarea>
+                </div>
+
+                <div class="u" tabindex="0" role="button" onclick="display()">Submit</div>
+
+
+
+
+
+            </div>
+            <div class="box2">
+                <div class="g lo">
+                    Live Preview
+
+                </div>
+                <div class="f ">
+                    
+                    <div class="yi">
+                        <div>Name:</div>
+                        <div id="name" class="p"></div>
+                    </div>
+                    <div class="yi">
+                        <div>Email:</div>
+                        <div id="email" class="p"></div>
+                    </div>
+                    <div class="yi">
+                        <div>Phone:</div>
+                        <div id="phone" class="p"></div>
+                    </div>
+                    <div class="yi">
+                        <div>Bio:</div>
+                        <div id="bio" class="p"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
